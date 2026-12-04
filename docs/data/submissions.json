@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T06:12:08+00:00",
+ "generated_at": "2026-12-04T08:27:27+00:00",
  "form_version": "20260804",
  "source": "ona",
- "submission_count": 59,
+ "submission_count": 60,
  "submissions": [
   {
    "id": 63700169,
@@ -1488,6 +1488,29 @@
    },
    "general_comments": {
     "pillar_2": "SE47 : 152 PoE/PoC activés dans sept provinces (dont le PoC Bulongo au Nord-Kivu et un PoC au Haut-Uélé) ; 131 sans interruption sur sept jours (86,2 %), de 8 h à 17 h. 2 201 966 voyageurs dépistés sur 2 266 269 passages (97,2 %) ; 97,9 % sensibilisés (Nord-Kivu 94,6 %, Bas-Uélé 85,8 %). 68 alertes notifiées (71 en SE46), dont 24 en Ituri et 15 au Bas-Uélé ; 24 alertes vivantes validées et 19 corps interceptés, dont 10 en Ituri. 73e cas positif du pilier : corps intercepté le 18/11 au PoC Mudzi Bala (Bunia), confirmé le 19/11 ; nouveau mode de transport clandestin de corps en véhicule détecté. Complétude des rapports 82 % (79 % en SE46), Sud-Kivu 56 % et Sud-Ubangi 60 % ; rapports de coordination 94 %. Grèves (2–3 mois d’arriérés) et insécurité (axes Butembo et Bolebole). Nord-Ubangi sans données PoE/PoC au niveau national."
+   }
+  },
+  {
+   "id": 69595307,
+   "date": "2026-11-29",
+   "submitted_at": "2026-12-04T07:07:56",
+   "pillar": "pillar_2",
+   "by": "A. K. S.",
+   "values": {
+    "pe1": 98.0,
+    "pe2": 94.0,
+    "pe3": 70.0,
+    "pe4": 86.0
+   },
+   "comments": {
+    "pe1": "2 285 078/2 342 644 dépistés (97,5 %) ; SE47 : 97,2 %.",
+    "pe2": "2 199 613/2 342 644 sensibilisés (93,9 %) ; SE47 : 97,9 % ; Nord-Kivu 78,5 %.",
+    "pe3": "70 alertes ; 22 vivantes validées ; 8 corps ; 2 cas positifs (SE47 : 68).",
+    "pe4": "133/155 sites sans interruption sur 7 jours (85,8 % ; SE47 : 86,2 %) ; complétude 81 %.",
+    "pe5": "Aucun contact intercepté rapporté. 8 corps interceptés."
+   },
+   "general_comments": {
+    "pillar_2": "SE48 : 155 PoE/PoC activés dans sept provinces (un PoC en Ituri ; Pont Kibali et Pont Nzoro au Haut-Uélé) ; 133 sans interruption sur sept jours (85,8 %), de 8 h à 17 h. 2 285 078 voyageurs dépistés sur 2 342 644 passages (97,5 %) ; 93,9 % sensibilisés (Nord-Kivu 78,5 %, Bas-Uélé 86,1 %). Haut-Uélé : passages presque doublés (419 699 contre 223 746). 70 alertes notifiées (68 en SE47), dont 22 à la Tshopo (aucune validée) et 21 en Ituri ; 22 alertes vivantes validées et 8 corps interceptés. Deux cas positifs en Ituri, interceptés le 24/11 aux PoC Irumu centre (Nyankunde) et Mudzi Bala (Bunia), confirmés le 25/11 (74e et 75e cas du pilier). Complétude des rapports 81 % (82 % en SE47), Sud-Kivu 56 % et Haut-Uélé 74 % ; rapports de coordination 92 %. Grèves (2–3 mois d’arriérés), insécurité (axes Butembo et Bolebole) et connectivité limitée ; pas d’isolement à Kavimvira, Kalundu et Baraka. Nord-Ubangi sans données PoE/PoC au niveau national."
    }
   }
  ]
